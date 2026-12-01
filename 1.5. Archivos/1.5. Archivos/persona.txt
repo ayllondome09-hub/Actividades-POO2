@@ -1,0 +1,4 @@
+{'nombre': 'Domenica', 'edad': 20, 'cedula': '0107896813'}
+nombre: Ana, edad: 21, cedula: 0105678901
+nombre: Ana, edad: 21, cedula: 0105678901
+{'nombre': 'Ana', 'edad': 21, 'cedula': '0105678901'}

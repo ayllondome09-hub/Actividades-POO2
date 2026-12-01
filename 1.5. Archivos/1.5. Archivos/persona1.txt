@@ -1,0 +1,31 @@
+Persona1
+nombreDomenica
+ Persona2
+edad20
+ Persona3
+cedula0107896813
+ Persona4
+nombreCarlos
+ Persona5
+edad22
+ Persona6
+cedula0102345678
+ Persona7
+nombreMaría
+ Persona8
+edad19
+ Persona9
+cedula0103456789
+ Persona10
+nombreLuis
+ Persona11
+edad25
+ Persona12
+cedula0104567890
+ Persona13
+nombreAna
+ Persona14
+edad21
+ Persona15
+cedula0105678901
+ nombre: Ana, edad: 21, cedula: 0105678901
